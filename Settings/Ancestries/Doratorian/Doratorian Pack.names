@@ -1,0 +1,14 @@
+{
+	"file_type": "names",
+	"version": 5,
+	"type": "markov_run",
+	"training_data": [
+		"Akfiasaki",
+		"Avenkyr",
+		"Delastraos",
+		"Rikosa",
+		"Daska",
+		"Jakrasato",
+		"Javinex"
+	]
+}

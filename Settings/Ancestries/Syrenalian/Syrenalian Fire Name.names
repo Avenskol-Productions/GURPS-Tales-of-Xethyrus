@@ -1,0 +1,17 @@
+{
+	"file_type": "names",
+	"version": 5,
+	"type": "markov_run",
+	"training_data": [
+		"Aeriskala",
+		"Alvaneia",
+		"Eathyratis",
+		"Fiera",
+		"Kata",
+		"Katafiera",
+		"Katasamnia",
+		"Shavikskala",
+		"Talfiera",
+		"Varinesa"
+	]
+}

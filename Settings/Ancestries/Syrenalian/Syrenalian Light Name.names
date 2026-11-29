@@ -1,0 +1,10 @@
+{
+	"file_type": "names",
+	"version": 5,
+	"type": "markov_run",
+	"training_data": [
+		"Eivistalus",
+		"Savistato",
+		"Xelastyr"
+	]
+}

@@ -1,0 +1,68 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Einfieran",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"age_script": "dice.roll(\"3d6+50\")",
+		"hair_options": [
+			{
+				"weight": 1,
+				"value": "Orange"
+			},
+			{
+				"weight": 2,
+				"value": "Ecru"
+			}
+		],
+		"eye_options": [
+			{
+				"weight": 2,
+				"value": "Yellow"
+			},
+			{
+				"weight": 1,
+				"value": "Orange"
+			}
+		],
+		"skin_options": [
+			{
+				"weight": 2,
+				"value": "Orange"
+			},
+			{
+				"weight": 1,
+				"value": "Yellow"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Left"
+			},
+			{
+				"weight": 1,
+				"value": "Right"
+			}
+		],
+		"name_generators": [
+			"Syrenalian Fire Name",
+			"Syrenalian Fire Name"
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male"
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female"
+			}
+		}
+	]
+}

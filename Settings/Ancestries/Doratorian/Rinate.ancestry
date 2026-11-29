@@ -1,0 +1,100 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Rinate",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"age_script": "dice.roll(\"3d6+100\")",
+		"skin_options": [
+			{
+				"weight": 1,
+				"value": "Silver"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Right"
+			},
+			{
+				"weight": 1,
+				"value": "Left"
+			}
+		],
+		"name_generators": [
+			"Doratorian Pack",
+			"Doratorian Name"
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male",
+				"hair_options": [
+					{
+						"weight": 1,
+						"value": "Silver"
+					},
+					{
+						"weight": 2,
+						"value": "Crimson"
+					},
+					{
+						"weight": 3,
+						"value": "Black"
+					}
+				],
+				"eye_options": [
+					{
+						"weight": 3,
+						"value": "Crimson"
+					},
+					{
+						"weight": 2,
+						"value": "Silver"
+					},
+					{
+						"weight": 1,
+						"value": "Inverted"
+					}
+				]
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female",
+				"hair_options": [
+					{
+						"weight": 1,
+						"value": "Silver"
+					},
+					{
+						"weight": 2,
+						"value": "Scarlet"
+					},
+					{
+						"weight": 3,
+						"value": "White"
+					}
+				],
+				"eye_options": [
+					{
+						"weight": 3,
+						"value": "Scarlet"
+					},
+					{
+						"weight": 2,
+						"value": "Silver"
+					},
+					{
+						"weight": 1,
+						"value": "Inverted"
+					}
+				]
+			}
+		}
+	]
+}

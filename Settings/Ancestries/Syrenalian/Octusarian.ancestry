@@ -1,0 +1,68 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Octusarian",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"age_script": "dice.roll(\"3d6+50\")",
+		"hair_options": [
+			{
+				"weight": 1,
+				"value": "Purple"
+			},
+			{
+				"weight": 2,
+				"value": "Brown"
+			}
+		],
+		"eye_options": [
+			{
+				"weight": 2,
+				"value": "Green"
+			},
+			{
+				"weight": 1,
+				"value": "Purple"
+			}
+		],
+		"skin_options": [
+			{
+				"weight": 2,
+				"value": "Purple"
+			},
+			{
+				"weight": 1,
+				"value": "Indigo"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Left"
+			},
+			{
+				"weight": 1,
+				"value": "Right"
+			}
+		],
+		"name_generators": [
+			"Syrenalian Dark Name",
+			"Syrenalian Dark Name"
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male"
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female"
+			}
+		}
+	]
+}

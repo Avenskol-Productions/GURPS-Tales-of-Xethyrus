@@ -1,0 +1,26 @@
+{
+	"file_type": "names",
+	"version": 5,
+	"type": "markov_run",
+	"training_data": [
+		"Eiviozal",
+		"Ixyrozal",
+		"Vanatiel",
+		"Veitrix",
+		"Vevinastra",
+		"Velegor",
+		"Aeriskala",
+		"Alvaneia",
+		"Eathyratis",
+		"Fiera",
+		"Kata",
+		"Katafiera",
+		"Katasamnia",
+		"Shavikskala",
+		"Talfiera",
+		"Varinesa",
+		"Eivistalus",
+		"Savistato",
+		"Xelastyr"
+	]
+}

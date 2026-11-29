@@ -1,0 +1,132 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Voderai",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"age_script": "dice.roll(\"3d6+100\")",
+		"skin_options": [
+			{
+				"weight": 1,
+				"value": "Ecru"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Right"
+			},
+			{
+				"weight": 1,
+				"value": "Left"
+			}
+		],
+		"name_generators": [
+			"Doratorian Pack",
+			"Doratorian Name"
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male",
+				"hair_options": [
+					{
+						"weight": 4,
+						"value": "Black"
+					},
+					{
+						"weight": 1,
+						"value": "Gold"
+					},
+					{
+						"weight": 2,
+						"value": "Yellow"
+					},
+					{
+						"weight": 3,
+						"value": "Ecru"
+					}
+				],
+				"eye_options": [
+					{
+						"weight": 3,
+						"value": "Blue"
+					},
+					{
+						"weight": 2,
+						"value": "Cyan"
+					},
+					{
+						"weight": 4,
+						"value": "Green"
+					},
+					{
+						"weight": 1,
+						"value": "Inverted"
+					}
+				]
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female",
+				"hair_options": [
+					{
+						"weight": 1,
+						"value": "Gold"
+					},
+					{
+						"weight": 8,
+						"value": "Pink"
+					},
+					{
+						"weight": 7,
+						"value": "Purple"
+					},
+					{
+						"weight": 2,
+						"value": "Yellow"
+					},
+					{
+						"weight": 6,
+						"value": "Green"
+					},
+					{
+						"weight": 5,
+						"value": "Cyan"
+					},
+					{
+						"weight": 4,
+						"value": "Blue"
+					},
+					{
+						"weight": 3,
+						"value": "Orange"
+					}
+				],
+				"eye_options": [
+					{
+						"weight": 4,
+						"value": "Blue"
+					},
+					{
+						"weight": 3,
+						"value": "Cyan"
+					},
+					{
+						"weight": 2,
+						"value": "Green"
+					},
+					{
+						"weight": 1,
+						"value": "Inverted"
+					}
+				]
+			}
+		}
+	]
+}

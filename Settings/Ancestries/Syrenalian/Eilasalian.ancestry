@@ -1,0 +1,68 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Eilasalian",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"age_script": "dice.roll(\"3d6+50\")",
+		"hair_options": [
+			{
+				"weight": 1,
+				"value": "Pink"
+			},
+			{
+				"weight": 2,
+				"value": "Tan"
+			}
+		],
+		"eye_options": [
+			{
+				"weight": 2,
+				"value": "Lime"
+			},
+			{
+				"weight": 1,
+				"value": "Pink"
+			}
+		],
+		"skin_options": [
+			{
+				"weight": 2,
+				"value": "Pink"
+			},
+			{
+				"weight": 1,
+				"value": "Magenta"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Left"
+			},
+			{
+				"weight": 1,
+				"value": "Right"
+			}
+		],
+		"name_generators": [
+			"Syrenalian Light Name",
+			"Syrenalian Light Name"
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male"
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female"
+			}
+		}
+	]
+}
