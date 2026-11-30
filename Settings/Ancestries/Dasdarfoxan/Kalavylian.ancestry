@@ -1,0 +1,73 @@
+{
+	"file_type": "ancestry",
+	"version": 5,
+	"name": "Kalavylian",
+	"common_options": {
+		"height_script": "entity.randomHeightInInches($st)",
+		"weight_script": "entity.randomWeightInPounds($st)",
+		"hair_options": [
+			{
+				"weight": 1,
+				"value": "Orange"
+			},
+			{
+				"weight": 2,
+				"value": "Tan"
+			}
+		],
+		"eye_options": [
+			{
+				"weight": 1,
+				"value": "White"
+			},
+			{
+				"weight": 2,
+				"value": "Silver"
+			}
+		],
+		"skin_options": [
+			{
+				"weight": 1,
+				"value": "Orange"
+			},
+			{
+				"weight": 2,
+				"value": "Yellow"
+			}
+		],
+		"handedness_options": [
+			{
+				"weight": 1,
+				"value": "Left"
+			},
+			{
+				"weight": 1,
+				"value": "Right"
+			}
+		]
+	},
+	"gender_options": [
+		{
+			"weight": 1,
+			"value": {
+				"name": "Male",
+				"age_script": "dice.roll(\"3d6+180\")",
+				"name_generators": [
+					"Kalavylian Title Male",
+					"Dasdarfoxan Name"
+				]
+			}
+		},
+		{
+			"weight": 1,
+			"value": {
+				"name": "Female",
+				"age_script": "dice.roll(\"3d6+360\")",
+				"name_generators": [
+					"Kalavylian Title Female",
+					"Dasdarfoxan Name"
+				]
+			}
+		}
+	]
+}

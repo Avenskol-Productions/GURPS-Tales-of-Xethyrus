@@ -1,0 +1,9 @@
+{
+	"file_type": "names",
+	"version": 5,
+	"type": "markov_run",
+	"weighted_training_data": {
+		"Mister": 5,
+		"Progenitor": 1
+	}
+}

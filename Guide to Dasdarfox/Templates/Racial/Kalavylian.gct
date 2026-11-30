@@ -1,0 +1,781 @@
+{
+	"file_type": "template",
+	"version": 5,
+	"id": "BuBjYMiKiBFRdNcjT",
+	"name": "Kalavylian",
+	"target_points": {
+		"min": 0,
+		"max": 100
+	},
+	"traits": [
+		{
+			"id": "T1VQtgRkZnvq21vzp",
+			"name": "Kalavylian",
+			"ancestry": "Kalavylian",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "t_MUGtOj5v5-WANk3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tGWOSEE6SmBHACE6Y"
+					},
+					"name": "Increased Dexterity",
+					"reference": "B15",
+					"tags": [
+						"Advantage",
+						"Attribute",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mLUl752n-kxd1SJzb",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mGNK9-KVdILSggamo"
+							},
+							"name": "No Fine Manipulators",
+							"cost_adj": "-40%",
+							"disabled": true
+						}
+					],
+					"points_per_level": 20,
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 3,
+					"calc": {
+						"points": 60,
+						"level": 3,
+						"current_level": 3
+					}
+				},
+				{
+					"id": "t-BwJ7MGGYlmZHB5s",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tqha9GlDBU9P-Wg-6"
+					},
+					"name": "Increased Strength",
+					"reference": "B14",
+					"tags": [
+						"Advantage",
+						"Attribute",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mj-Hsy-58aribPIOp",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mCA2V9-fl20NO8UjK"
+							},
+							"name": "No Fine Manipulators",
+							"reference": "B15",
+							"cost_adj": "-40%",
+							"disabled": true
+						},
+						{
+							"id": "mF_OwgwXDQ9wr_3FY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mw7lkiPEcC7TP6c4p"
+							},
+							"name": "Size",
+							"reference": "B15",
+							"cost_adj": "-10%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mYty3GC1wLkUqV2xP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m41oIk72u--LmOdNp"
+							},
+							"name": "Super-Effort",
+							"reference": "SU24",
+							"cost_adj": "300%",
+							"disabled": true
+						}
+					],
+					"points_per_level": 10,
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "st",
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": 10,
+						"level": 1,
+						"current_level": 1
+					}
+				},
+				{
+					"id": "t7yRwbQtcOvPB6u1f",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tERWfEKV80M6toQn3"
+					},
+					"name": "Increased Will",
+					"reference": "B16",
+					"tags": [
+						"Advantage",
+						"Attribute",
+						"Mental"
+					],
+					"points_per_level": 5,
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "will",
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 2,
+					"calc": {
+						"points": 10,
+						"level": 2,
+						"current_level": 2
+					}
+				},
+				{
+					"id": "t0tL-jiFWO_A6HCYa",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "txnM_WQ3Sz7eeA344"
+					},
+					"name": "Bad Sight (Nearsighted)",
+					"reference": "B123",
+					"local_notes": "Double actual distance to the target when calculating the range modifier for ranged attacks",
+					"tags": [
+						"Disadvantage",
+						"Physical"
+					],
+					"modifiers": [
+						{
+							"id": "mUi4kuxgGUpRuaOHQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mchsjBy56rzneoikt"
+							},
+							"name": "Mitigator",
+							"local_notes": "Glasses",
+							"cost_adj": "-60%"
+						}
+					],
+					"base_points": -25,
+					"features": [
+						{
+							"type": "conditional_modifier",
+							"situation": "to Vision rolls to spot items more than 1 yd away",
+							"amount": -6
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "to all melee attacks",
+							"amount": -2
+						}
+					],
+					"calc": {
+						"points": -10
+					}
+				},
+				{
+					"id": "tok_GR-RR1YlP_JYm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "t1Ob8iazARmhXvVrZ"
+					},
+					"name": "Ally (@Who@)",
+					"reference": "B36,P41",
+					"tags": [
+						"Advantage",
+						"Social"
+					],
+					"replacements": {
+						"Who": "Temporal Fugue"
+					},
+					"modifiers": [
+						{
+							"id": "MHHVFmSeVjgKoIQ9Y",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MKZ_lD6nb8YkM_joD"
+							},
+							"name": "Point Total",
+							"reference": "B37",
+							"children": [
+								{
+									"id": "mQirJy7kRP38hMzx9",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mau2Zd7MflLWZ5Aw2"
+									},
+									"name": "25% of your starting points",
+									"reference": "B37",
+									"cost_adj": "1",
+									"disabled": true
+								},
+								{
+									"id": "m9diJrtz0N41C2XTs",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mgZSSxxQrWXiPxjpn"
+									},
+									"name": "50% of your starting points",
+									"reference": "B37",
+									"cost_adj": "2"
+								},
+								{
+									"id": "mvQxALOijv48MeUPI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mBC6VGLOdgXRONiSK"
+									},
+									"name": "75% of your starting points",
+									"reference": "B37",
+									"cost_adj": "3",
+									"disabled": true
+								},
+								{
+									"id": "mrYmDkUe9Dw14MaFX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mXFEWS1VGXTPkV28n"
+									},
+									"name": "100% of your starting points",
+									"reference": "B37",
+									"cost_adj": "5",
+									"disabled": true
+								},
+								{
+									"id": "mIgVBkbsY9s7U_9yZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "myPe2fSY4vnh68jMW"
+									},
+									"name": "150% of your starting points",
+									"reference": "B37",
+									"cost_adj": "10",
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "My2iEsjQk41TdI09y",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MQaEKqIyPTLElooNW"
+							},
+							"name": "Ally Group",
+							"reference": "B37",
+							"children": [
+								{
+									"id": "msoulNPYaW1fJ8GDV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mBpvjTBP5rea0ipi0"
+									},
+									"name": "Group of 6-10",
+									"reference": "B37",
+									"cost_adj": "x6",
+									"disabled": true
+								},
+								{
+									"id": "msHOKjyy49TAv2DFg",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m7UWzAEO_Ni8-Ujxc"
+									},
+									"name": "Group of 11-20",
+									"reference": "B37",
+									"cost_adj": "x8",
+									"disabled": true
+								},
+								{
+									"id": "mT6DrowfgQZSJUbua",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2X26CeJK_y3Q7ntJ"
+									},
+									"name": "Group of 21-50",
+									"reference": "B37",
+									"cost_adj": "x10",
+									"disabled": true
+								},
+								{
+									"id": "muvqqEaUQDfUOKtKb",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "me1Ug15R-JWzUknsG"
+									},
+									"name": "Group of 51-100",
+									"reference": "B37",
+									"cost_adj": "x12",
+									"disabled": true
+								},
+								{
+									"id": "miVDBy-_RlUv5LbHW",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m6op-x87pq80k5r1f"
+									},
+									"name": "Group of 101-1000",
+									"reference": "B37",
+									"cost_adj": "x18",
+									"disabled": true
+								},
+								{
+									"id": "mrGUGhwfqr91MKxq3",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mi3yzk1t8Bwoic4x3"
+									},
+									"name": "Group of 1001-10000",
+									"reference": "B37",
+									"cost_adj": "x24",
+									"disabled": true
+								},
+								{
+									"id": "m17yOIYE85a5o5b0M",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "myFO_vO9hbj9VW-4a"
+									},
+									"name": "Group of 10001-100000",
+									"reference": "B37",
+									"cost_adj": "x30",
+									"disabled": true
+								},
+								{
+									"id": "m0EmSn9ZkN2CF3z2S",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mWgEH3BOxwNX-iSRu"
+									},
+									"name": "Group of 100001-1000000",
+									"reference": "B37",
+									"cost_adj": "x36",
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "m6_8QCGcLNbTZ9T-y",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mVzdHYM_kPEXr0ON7"
+							},
+							"name": "Minion",
+							"reference": "B38",
+							"local_notes": "IQ 0 or Heteronomy",
+							"disabled": true
+						},
+						{
+							"id": "mQboNIR4iCwlz4Ej8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m7e9jkvT5fyAeJFfM"
+							},
+							"name": "Minion",
+							"reference": "B38",
+							"cost_adj": "50%"
+						},
+						{
+							"id": "mWnYLCerZuw5jug8j",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mmU82GlZABjT8PIzo"
+							},
+							"name": "Special Abilities",
+							"reference": "B38",
+							"local_notes": "@Abilities@",
+							"cost_adj": "50%",
+							"disabled": true
+						},
+						{
+							"id": "MeuYe6lshPKOeLN1q",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MR3sPr-WUS9OWhVUM"
+							},
+							"name": "Summonable",
+							"children": [
+								{
+									"id": "m5SRn3RykpudBFY8p",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2keNP3IBxUEenZtb"
+									},
+									"name": "Summonable",
+									"reference": "B38,P41",
+									"cost_adj": "100%"
+								},
+								{
+									"id": "mZUWCwwP60Ak85MFI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "msHz18p8CN70fRXOi"
+									},
+									"name": "Conjured",
+									"reference": "DF9:4,P41",
+									"cost_adj": "100%",
+									"disabled": true
+								},
+								{
+									"id": "m4-eATvID4ytZCQ7D",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m1pdB7856vN3p6L7o"
+									},
+									"name": "Harder Summoning 1",
+									"reference": "DF9:4",
+									"cost_adj": "-5%",
+									"disabled": true
+								},
+								{
+									"id": "mimRFL_pvFxGry9Tn",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mr-vcLkD0FZZ-KKeg"
+									},
+									"name": "Harder Summoning 2",
+									"reference": "DF9:4",
+									"cost_adj": "-10%",
+									"disabled": true
+								},
+								{
+									"id": "mjLwk3zUdAinFQiyF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m2ODiVJsg_6TG9thv"
+									},
+									"name": "Harder Summoning 3",
+									"reference": "DF9:4",
+									"cost_adj": "-20%",
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "MifpnlT7RVWdv4Na2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MjPCA4yB6jON5ZNgP"
+							},
+							"name": "Sympathy",
+							"reference": "B38",
+							"children": [
+								{
+									"id": "mMdMMVL5vUg1gWYl8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mJiPWSv1U8Vwi0wa9"
+									},
+									"name": "Sympathy",
+									"reference": "B38",
+									"local_notes": "Death of one party reduces the other to 0 HP",
+									"cost_adj": "-25%",
+									"disabled": true
+								},
+								{
+									"id": "mwGYJXcmTYcQjm0E7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mTIE-3CENLK8echsM"
+									},
+									"name": "Sympathy",
+									"reference": "B38",
+									"local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+									"cost_adj": "-5%",
+									"disabled": true
+								},
+								{
+									"id": "m0SfnI0Mbi-cYxrEp",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "moA__FfolnfuZgSlV"
+									},
+									"name": "Sympathy",
+									"reference": "B38",
+									"local_notes": "Death of one party kills the other",
+									"cost_adj": "-50%",
+									"disabled": true
+								},
+								{
+									"id": "m9sEVH_jh7hOx4if7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m7G5HzH-gyoFsOk3s"
+									},
+									"name": "Sympathy",
+									"reference": "B38",
+									"local_notes": "Death of one party kills the other and wounds affect ally but not you",
+									"cost_adj": "-10%",
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "mZ6xAT0KY5Ax3O6Di",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mBAhsNaRQDeq97UdU"
+							},
+							"name": "Unwilling",
+							"reference": "B38",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "m6Rrp7MZiZ6qH6TZm",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m6nekZTHmq6mMOZcC"
+							},
+							"name": "Favor",
+							"reference": "B55",
+							"cost_adj": "x0.2",
+							"disabled": true
+						}
+					],
+					"frequency": 9,
+					"calc": {
+						"points": 5
+					}
+				},
+				{
+					"id": "TO6rJbiLP6MIL31Zx",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Psionics/Psionics Traits.adq",
+						"id": "T9HJpWDZTlqarEZqJ"
+					},
+					"name": "Psychometabolism",
+					"reference": "PSI75",
+					"tags": [
+						"Psionics",
+						"Psychometabolism"
+					],
+					"children": [
+						{
+							"id": "tzQczasGZtIYtCqgq",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Psionics/Psionics Traits.adq",
+								"id": "tLLwKnwd47-89T7Mb"
+							},
+							"name": "Damage Control",
+							"reference": "PSI75",
+							"tags": [
+								"Mental",
+								"Psionics",
+								"Psychometabolism"
+							],
+							"modifiers": [
+								{
+									"id": "msTW2JfOxJvwLmMag",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "m1IWSU2lZDAa-oMbI"
+									},
+									"name": "Damage Control_1",
+									"cost_adj": "8",
+									"disabled": true
+								},
+								{
+									"id": "mD6cpzwe2o8Lus56L",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "m9RytyzMhCquBAq2A"
+									},
+									"name": "Damage Control_2",
+									"cost_adj": "24",
+									"disabled": true
+								},
+								{
+									"id": "mUFJ4EnyObrwsKmeT",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "ml4S7sB_bkQU7EyCY"
+									},
+									"name": "Damage Control_3",
+									"cost_adj": "32",
+									"disabled": true
+								},
+								{
+									"id": "mgH6rh-IgjMRrrUaF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "metON0vmVCltzOnzp"
+									},
+									"name": "Damage Control_4",
+									"cost_adj": "64",
+									"disabled": true
+								},
+								{
+									"id": "mY3cifDU7gEfYIcrK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "mF_LLmhA7AczOxsY-"
+									},
+									"name": "Damage Control_5",
+									"cost_adj": "72",
+									"disabled": true
+								},
+								{
+									"id": "mfAc-x_6E8J4ZVTx6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "mar5bq3uTZBI59JCf"
+									},
+									"name": "Damage Control_6",
+									"cost_adj": "92",
+									"disabled": true
+								},
+								{
+									"id": "mL0hMn1khnhVwuAGI",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Psionics/Psionics Traits.adq",
+										"id": "mFah_vu4qsZjoikNm"
+									},
+									"name": "Damage Control_7",
+									"cost_adj": "112",
+									"disabled": true
+								}
+							],
+							"calc": {
+								"points": 0
+							}
+						},
+						{
+							"id": "tzes3IidrKs9Kq9tR",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Psionics/Psionics Traits.adq",
+								"id": "tkB5FyLplsC5f2EvN"
+							},
+							"name": "Projected Senses",
+							"reference": "PSI75",
+							"tags": [
+								"Mental",
+								"Psionocs",
+								"Psychometabolism"
+							],
+							"points_per_level": 7,
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 7,
+								"level": 1,
+								"current_level": 1
+							}
+						},
+						{
+							"id": "tHX98g4AC9de5vwxE",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Psionics/Psionics Traits.adq",
+								"id": "tDASF3HeYnJJc_iUH"
+							},
+							"name": "Psychometabolism Talent",
+							"tags": [
+								"Mental",
+								"Power",
+								"Psychometabolism"
+							],
+							"points_per_level": 5,
+							"features": [
+								{
+									"type": "skill_bonus",
+									"selection_type": "skills_with_name",
+									"tags": {
+										"compare": "is",
+										"qualifier": "PsionicSkill:Psychometabolism"
+									},
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"can_level": true,
+							"levels": 1,
+							"calc": {
+								"points": 5,
+								"level": 1,
+								"current_level": 1
+							}
+						}
+					],
+					"calc": {
+						"points": 12
+					}
+				}
+			],
+			"calc": {
+				"points": 87
+			}
+		}
+	]
+}
