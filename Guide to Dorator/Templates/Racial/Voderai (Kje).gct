@@ -15,6 +15,29 @@
 			"container_type": "ancestry",
 			"children": [
 				{
+					"id": "tkmO4BKP9R9myjoLw",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tUJz4wvVveMiGDX0R"
+					},
+					"name": "Extended Lifespan",
+					"reference": "B53",
+					"tags": [
+						"Advantage",
+						"Exotic",
+						"Physical"
+					],
+					"points_per_level": 2,
+					"can_level": true,
+					"levels": 6,
+					"calc": {
+						"points": 12,
+						"level": 6,
+						"current_level": 6
+					}
+				},
+				{
 					"id": "tHYo-XDxQrEOfVhfq",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
@@ -611,25 +634,6 @@
 					}
 				},
 				{
-					"id": "thfaXbbGHjvD_dFjn",
-					"source": {
-						"library": "richardwilkes/gcs_master_library",
-						"path": "Basic Set/Basic Set Traits.adq",
-						"id": "thdJ55ghf__io9AQa"
-					},
-					"name": "Longevity",
-					"reference": "B66",
-					"local_notes": "You fail aging rolls only on a 17 or 18, or only on an 18 if your modified HT is 17 or better",
-					"tags": [
-						"Advantage",
-						"Physical"
-					],
-					"base_points": 2,
-					"calc": {
-						"points": 2
-					}
-				},
-				{
 					"id": "tgFrotgHsgzZFJsYJ",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
@@ -1154,7 +1158,7 @@
 				}
 			],
 			"calc": {
-				"points": 168
+				"points": 178
 			}
 		}
 	],
